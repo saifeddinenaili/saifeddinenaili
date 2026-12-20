@@ -155,28 +155,6 @@ I enjoy working on practical projects involving Linux administration, network en
 ---
 
 <!-- ============================================ -->
-<!--               GITHUB ANALYTICS               -->
-<!-- ============================================ -->
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=saifeddinenaili&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saifeddinenaili&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7"/>
-
-</div>
-
-<div align="center">
-
-<img width="70%" src="https://streak-stats.demolab.com?user=saifeddinenaili&theme=tokyonight&hide_border=true&background=0D1117&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7"/>
-
-</div>
-
----
-
-<!-- ============================================ -->
 <!--                  CONNECT                     -->
 <!-- ============================================ -->
 
