@@ -168,14 +168,14 @@ I'm always interested in learning, collaborating, and discussing technologies re
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<!-- Add your LinkedIn profile -->
-<!--
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/seifeddine-naili-67758a38b/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
--->
 
 </div>
+
+---
+
 
 ---
 
